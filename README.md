@@ -87,6 +87,7 @@ claude
 | `docs/01-new-projects.md` | 2026年9月に作り直された Projects の考え方。まとめ役(コーディネーター)とスレッド、旧プロジェクトとの違い |
 | `docs/02-claude-vs-claude-code.md` | Claude(AI モデルとチャットのアプリ)と Claude Code(コードを直して動かす道具)の違いと関係 |
 | `docs/03-artifact-sharing.md` | Artifact を誰に・どこまで見せられるか。Pro プランでメールで招待し、編集してもらえるか |
+| `docs/04-voice-input.md` | Quick write(どのアプリにも音声で入力)、対応言語の拡大、ライブ翻訳、音声モードの作業依頼、Claude Code の /voice と音声通話 |
 
 <!-- toc:end -->
 
