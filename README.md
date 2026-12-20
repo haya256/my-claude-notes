@@ -85,6 +85,7 @@ claude
 | ファイル | 内容 |
 |---|---|
 | `docs/01-new-projects.md` | 2026年9月に作り直された Projects の考え方。まとめ役(コーディネーター)とスレッド、旧プロジェクトとの違い |
+| `docs/02-claude-vs-claude-code.md` | Claude(AI モデルとチャットのアプリ)と Claude Code(コードを直して動かす道具)の違いと関係 |
 
 <!-- toc:end -->
 

@@ -24,6 +24,7 @@ Claude Code本体の機能のほか、Claude Codeと一緒によく使う外部�
 | 記事 | 内容 |
 |---|---|
 | [新しいプロジェクト(Projects)のしくみ](docs/01-new-projects.md) | 2026年9月に作り直された Projects の考え方。まとめ役(コーディネーター)とスレッド、旧プロジェクトとの違い |
+| [Claude と Claude Code の違い](docs/02-claude-vs-claude-code.md) | Claude(AI モデルとチャットのアプリ)と Claude Code(コードを直して動かす道具)の違いと関係 |
 
 <!-- toc:end -->
 
